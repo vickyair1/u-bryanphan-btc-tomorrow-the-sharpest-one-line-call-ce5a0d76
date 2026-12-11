@@ -6,7 +6,7 @@
 
 Bounty: https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
 
-One sharp BTC call for tomorrow: an exact Dec 11 close at $51,640, driven by Thursday's 13:30 UTC November CPI print coming in soft (core 0.1% m/m against a 0.2% forecast) and squeezing shorts through the $51,100 Fed-day high. The program writes the call to `/output/entry.txt` for the judge.
+Saturday expiry-unwind call: BTC closes Dec 12 at $50,245, up 6.5% from the $47,178 anchor, as Friday's 08:00 UTC Deribit weekly expiry ($1.74B open interest) lifts $105M of put hedges stacked at the $50,000 strike toward $54,000 max pain. Running the program writes that single sentence to `/output/entry.txt` for judging.
 
 ## Run it
 
